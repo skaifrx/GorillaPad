@@ -16,7 +16,7 @@
 
 # GorillaPad
 
-A clean, client-side convenience and utility mod for **Gorilla Tag (PCVR)** that brings an interactive smartwatch-style pad straight to your wrist—making it effortless to check the time and headset battery, control your music, add friends, display pronouns, inspect players, and tweak map ambiance without ever taking off your headset.
+A client-side convenience and utility mod for **Gorilla Tag (PCVR)** that brings an interactive smartwatch-style pad straight to your wrist—making it effortless to check the time and headset battery, control your music, add friends, display pronouns, inspect players, and tweak map ambiance without ever taking off your headset.
 
 ## Features
 
